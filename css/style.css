@@ -535,6 +535,8 @@ footer{background:var(--forest-dark);color:rgba(255,255,255,.82);padding:64px 0 
 .social-row a:hover{background:var(--turquoise);color:var(--forest-dark);}
 .social-row svg{width:17px;height:17px;}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.78rem;color:rgba(255,255,255,.55);}
+.footer-credit a{color:rgba(255,255,255,.8);text-decoration:underline;text-underline-offset:2px;}
+.footer-credit a:hover{color:#fff;}
 
 .float-wa{
   position:fixed;bottom:calc(22px + env(safe-area-inset-bottom, 0px));right:calc(22px + env(safe-area-inset-right, 0px));z-index:600;
